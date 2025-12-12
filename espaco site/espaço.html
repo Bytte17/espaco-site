@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Universo em Foco — Sistema Solar, Luas, Estrelas e Galáxias</title>
+  <meta name="description" content="Site educativo sobre o espaço: O nosso sistema solar, planetas, principais luas, estrelas famosas e galáxias notáveis." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" /> 
+</head>
+<body>
+  <canvas id="starfield" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">Universo<span>•</span>em<span>•</span>Foco</h1>
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+      <nav class="site-nav" id="nav">
+        <a href="#inicio">Início</a>
+        <a href="#sistema-solar">Sistema Solar</a>
+        <a href="#planetas-anões">Planetas Anões</a>
+        <a href="#luas">Luas</a>
+        <a href="#estrelas">Estrelas</a>
+        <a href="#galaxias">Galáxias</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio" class="container">
+    <section class="hero">
+      <h2>Explorando o Espaço</h2>
+      <p>Conheça o nosso <strong>Sistema Solar</strong>, <strong>planetas</strong> de todos os tipos,  suas principais <strong>luas</strong>, algumas das <strong>estrelas mais famosas</strong> e <strong>galáxias</strong> impressionantes. Role para navegar ou use o menu.</p>
+      <div class="hero-cta">
+        <a class="btn" href="#sistema-solar">Começar</a>
+        <button class="btn secondary" id="toggle-animation">Pausar estrelas</button>
+      </div>
+    </section>
+
+    <section id="Sistema-solar" class="section">
+      <h3>🪐 Sistema Solar</h3>
+      <p>Os oito planetas que orbitam o Sol, em ordem a partir dele, são: Mercúrio, Vênus, Terra, Marte, Júpiter, Saturno, Urano e Netuno. Abaixo, visualize um resumo rápido:</p>
+      <div id="planetas" class="grid cards"></div>
+    </section>
+
+  <section id="Panetas Anões" class="section">
+      <h3>🔵 Planetas Anões</h3>
+      <p>Está localizado no Cinturão de Kuiper, uma região gelada além de Netuno, cheia de objetos semelhantes a Plutão</p>
+      <div id="planetas-anões" class="grid cards"></div>
+    </section>
+
+    <section id="Luas" class="section">
+      <h3>🌕 Luas em Destaque</h3>
+      <p>Algumas das luas mais conhecidas e estudadas por cientistas.</p>
+      <div id="luas" class="grid cards"></div>
+    </section>
+
+    <section id="Estrelas" class="section">
+      <h3>⭐ Estrelas Famosas</h3>
+      <p>Estrelas notáveis por seu brilho, proximidade ou importância cultural.</p>
+      <div id="estrelas" class="grid cards"></div>
+    </section>
+
+    <section id="Galáxias" class="section">
+      <h3>🌌 Galáxias Notáveis</h3>
+      <p>Estruturas gigantes de bilhões de estrelas — nosso lar é a Via Láctea.</p>
+      <div id="galaxias" class="grid cards"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Feito para estudos — conteúdo resumido. Fontes recomendadas: NASA, ESA, APOD.</p>
+      <button class="btn tiny" id="scrollTop">Voltar ao topo ↑</button>
+    </div>
+  </footer>
+
+  <div id="modal" class="modal" aria-hidden="true" role="dialog" aria-modal="false">
+    <div class="modal-content" role="document">
+      <button class="modal-close" aria-label="Fechar">×</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
